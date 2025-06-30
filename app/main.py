@@ -9,6 +9,8 @@ from app.api.integration import router as integration_router
 from app.api.webhook import router as webhook_router
 from app.middleware.rate_limit import RateLimitMiddleware
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = FastAPI(title="Multi-Tenant SaaS Platform")
